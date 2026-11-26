@@ -37,6 +37,13 @@
     <img src="https://img.shields.io/badge/Tuist-black?style=for-the-badge&logo=Swift&logoColor=purple" alt="Tuist" />
   </p>
 
+  <h3>🍎 FLUTTER Tech Stack</h3>
+  <p>
+    <img src="https://img.shields.io/badge/Dart-black?style=for-the-badge&logo=Dart&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Riverpod-black?style=for-the-badge&logo=flutter&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Bloc-black?style=for-the-badge&logo=flutter&logoColor=white"/>
+  </p>
+
   <!-- Tools -->
   <h3>🧰 Tools</h3>
   <p>
